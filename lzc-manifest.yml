@@ -18,7 +18,8 @@ application:
 services:
   trackferry:
     # madrays/trackferry:1.5.0 ← 上游 Docker Hub tag（无 v 前缀）
-    image: docker.1ms.run/madrays/trackferry:1.5.0@sha256:6b3adc3420822b25485963d7410dcdd66698f48f1a4c051fa1b4b8387897786f
+    # upstream: docker.io/madrays/trackferry:1.11.1
+    image: registry.lazycat.cloud/czyt/madrays/trackferry:57e77851b53c62f8
     environment:
       - TZ=Asia/Shanghai
       # 音箱取歌的地址：默认懒猫主机内网 IP（与音箱同局域网可达）。
