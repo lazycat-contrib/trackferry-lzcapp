@@ -1,5 +1,5 @@
 package: community.lazycat.app.trackferry
-version: 1.11.1
+version: 1.18.0
 name: TrackFerry
 description: "Let Xiaomi smart speakers play music from your fnOS (Feiniu) music library and free online sources. Voice song requests on Xiao AI speakers, no flashing required."
 min_os_version: 1.5.0
